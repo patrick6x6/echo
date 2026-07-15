@@ -1,0 +1,15 @@
+{
+  "summary": "Sourcey-generated API reference documentation for labstack/echo, a high-performance Go web framework",
+  "observations": [
+    "runx-cli 0.6.14 confirmed via runx --version",
+    "Target repository: https://github.com/labstack/echo at commit 70b31c2ca5131f4eda9c56d78294e8a0573f8645, MIT licensed",
+    "Sourcey v3.6.5 used with godoc adapter in snapshot mode to generate docs from Go source",
+    "3 packages documented: echo (main), echotest (testing), middleware (HTTP middleware) with87 public APIs total",
+    "5 HTML pages generated: index, api-reference index, package-root, pkg-echotest, pkg-middleware",
+    "Sourcey command: sourcey godoc -m . -o godoc.json && sourcey build -o dist",
+    "Docs deployed to GitHub Pages at https://patrick6x6.github.io/echo/",
+    "PR submitted to upstream: https://github.com/labstack/echo/pull/3045",
+    "sourcey.config.ts uses godoc adapter with snapshot mode for reproducible builds",
+    "Coverage includes all exported types, functions, interfaces, and methods across all packages"
+  ]
+}
